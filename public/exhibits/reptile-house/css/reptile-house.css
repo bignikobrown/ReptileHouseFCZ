@@ -368,7 +368,7 @@ article .sunda-reproduction {
 }
 
 
-article .mossy-frog-conservation, .poison-conservation, sunda-conservation {
+article .mossy-frog-conservation, .poison-conservation, .sunda-conservation {
     display: flex;
     flex-direction: column;
     background-color: #FBCC9D;
@@ -474,7 +474,7 @@ article .poison-behavior {
 }
 
 /* sunda behavior */
-article .poison-behavior {
+article .sunda-behavior {
     display: flex;
     background-repeat: no-repeat;
     background-position: center;
@@ -490,7 +490,7 @@ article .poison-behavior {
         transform: scaleX(-1);
     }
 
-    & .poison-overlay-box-behavior {
+    & .sunda-overlay-box-behavior {
         transform: scaleX(-1);
         display: flex;
         position: relative;
@@ -575,7 +575,34 @@ section.poison-habitat-container{
     }
 }
 
-section.mossy-frog-bottom, .poison-bottom{
+/* Sunda Habitat */
+section.sunda-habitat-container{
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    top: 60vh;
+
+
+    & section.sunda-habitat{
+        display: flex;
+        flex: row;
+        width: 70%;
+        height: 35vh;
+        background-color: #FBCC9D;
+        box-shadow: black;
+        
+        & section.information-container {
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+        }
+    }
+}
+
+section.mossy-frog-bottom, .poison-bottom, .sunda-bottom{
     display: flex;
     margin-top: 26vh;
     margin-bottom: 10vh;
