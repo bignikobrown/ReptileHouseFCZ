@@ -61,46 +61,7 @@ div.fcz-header-container {
     }
 }
 
-footer {
-    display: flex;
-    background-color: #809A38;
-    grid-template-columns: 1fr 10fr;
-    align-items: center;
 
-}
-
-#fcz-breadcrumb-list-footer {
-    line-height: 40px;
-    font-size: 24px;
-}
-
-#fcz-logo {
-    margin-left: 100px;
-}
-
-a,
-footer {
-    color: rgb(0, 0, 0);
-    text-align: center;
-}
-
-footer a {
-    text-decoration: none;
-}
-
-#footer-title {
-    font-weight: bold;
-
-}
-
-.footer-line {
-    height: 200px;
-    margin-left: 100px;
-}
-
-.hero-img {
-    filter: blur(2px);
-}
 .hero-img {
     width: 100%;
     height: 817px;
@@ -121,14 +82,7 @@ footer a {
     left: 50%;
     transform: translate(-50%, -50%);
 }
-.page-description {
-    margin-top: 60px;
-    font-size: 48px;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
+
 .breadcrumb-section {
     position: absolute;
     bottom: 8px;
@@ -163,11 +117,14 @@ footer a {
     list-style-type: none;
 }
 
+
+/* Vietnamese Mossy Frog */
 .animal-hero {
     position: relative;
     width: 100%;
     height: 80vh;
     margin-bottom: 10vh;
+    background-color: black;
 
     & div.blur {
         width: 100%;
@@ -176,11 +133,19 @@ footer a {
         background-position: center;
         background-repeat: no-repeat;
         filter: blur(5px);
+
+        &.mossy-frog {
+            background-image: url("../assets/images/vietnamese-mossy-frog-hero.jpg");
+            background-position-y: -60vh;
+        }
+        
     }
-    
-    &.mossy-frog {
-        background-image: url("../assets/images/vietnamese-mossy-frog-hero.jpg");
-        background-position-y: -60vh;
+    &.poison {
+        background-image: url("../assets/images/poison-dart-frog-hero.jpg");
+        background-position-y: 0vh;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
     }
 
     & .text-container {
@@ -215,11 +180,7 @@ footer a {
     }
 }
 
-hr.orange-side {
-    width: 100px;
-    height: 100%;
-}
-
+/* Vietnam Mossy Frog */
 article .mossy-frog-description {
     display: flex;
     width: 100%;
@@ -268,7 +229,54 @@ article .mossy-frog-description {
     }
 }
 
-article .mossy-frog-conservation {
+/* Poison Dart Frog */
+article .poison-description {
+    display: flex;
+    width: 100%;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+
+    & hr {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    &.img {
+        background-image: url("../assets/images/poison-dart-frog-description.jpg");
+        background-position-y: 30%;
+    }
+
+    & .poison-overlay-box-description {
+        display: flex;
+        right: 0;
+        width: 40%;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+
+        & h2 {
+
+            margin-bottom: 1%;
+           color: white;
+        }
+
+        & p {
+            max-width: 70%;
+            margin-bottom: 1%;
+            color: white;
+        }
+    }
+}
+
+
+article .mossy-frog-conservation, .poison-conservation {
     display: flex;
     flex-direction: column;
     background-color: #FBCC9D;
@@ -285,6 +293,7 @@ article .mossy-frog-conservation {
     }
 }
 
+/* Vietnamese Mossy Frog */
 article .mossy-frog-behavior {
     display: flex;
     background-repeat: no-repeat;
@@ -328,11 +337,55 @@ article .mossy-frog-behavior {
     }
 }
 
-section.mossy-frog-habitat-placement {
-    position: relative;
+/* Poison Dart Frog */
+article .poison-behavior {
+    display: flex;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 115vh;
+    color: white;
+    justify-content: start;
+
+    &.img {
+        background-image: url("../assets/images/poison-dart-frog-behavior.jpg");
+        background-position-y: 30%;
+        transform: scaleX(-1);
+    }
+
+    & .poison-overlay-box-behavior {
+        transform: scaleX(-1);
+        display: flex;
+        position: relative;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        width: 30%;
+        left: 0;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    & hr.orange {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    & h2,
+    p {
+        width: 70%;
+        margin-bottom: 1%;
+    }
 }
 
-section.mossy-frog-habitat-container {
+section.mossy-frog-habitat-placement, .poison-habitat-placement {
+    position: relative;
+}
+/* Vietnamese Mossy Frog */
+section.mossy-frog-habitat-container{
     position: absolute;
     display: flex;
     width: 100%;
@@ -341,14 +394,43 @@ section.mossy-frog-habitat-container {
     border-radius: 8px;
     top: 45vh;
 
-    & section.mossy-frog-habitat {
+
+    & section.mossy-frog-habitat{
         display: flex;
         flex: row;
         width: 70%;
         height: 40vh;
         background-color: #FBCC9D;
         box-shadow: black;
+        
+        & section.information-container {
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+        }
+    }
 
+}
+
+/* Poison Dart Frog */
+section.poison-habitat-container{
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    top: 100vh;
+
+
+    & section.poison-habitat{
+        display: flex;
+        flex: row;
+        width: 70%;
+        height: 35vh;
+        background-color: #FBCC9D;
+        box-shadow: black;
+        
         & section.information-container {
             align-items: center;
             display: flex;
@@ -357,7 +439,7 @@ section.mossy-frog-habitat-container {
     }
 }
 
-section.mossy-frog-bottom{
+section.mossy-frog-bottom, .poison-bottom{
     display: flex;
     margin-top: 26vh;
     margin-bottom: 10vh;
@@ -452,7 +534,7 @@ h2 {
     font-weight: lighter;
 }
 
-.header-separator-index {
+.header-separator {
     left: 10%;
     margin-top: -50px;
     margin-bottom: 80px;
@@ -484,7 +566,7 @@ h2 {
     & div.blur {
         width: max-content;
         height: max-content;
-        filter: blur(3px);
+        filter: blur(8px);
     }
 
     & h1,
@@ -519,54 +601,10 @@ article .mossy-frog-description {
     }
 }
 
-.bottom-hero {
-    position: relative;
-    margin-top: 80px;
-
-    .texts,
-    p {
-        position: absolute;
-        text-align: bottom left;
-        font-size: 64px;
-        color: white;
-        font-family: "libre-franklin";
-        font-weight: 200px;
-        bottom: 8px;
-        right: 16px;
-        transform: translateX(-20px);
-    }
-
-    img {
-        width: 100%;
-        height: 784px;
-        object-fit: cover;
-        object-position: center;
-    }
-
-    & #natural-green {
-        color: #D2FF54
-    }
-
-    & .bottom-hero-line {
-        background-color: orange;
-        height: 6px;
-        transform: translateY(-62px);
-        border-radius: 9px;
-        border: none;
-        width: 1176px;
-        margin-left: auto;
-        margin-right: 0;
-    }
-}
-
-.poison-dart-frog-hero {
-    border-radius: 40;
-}
 .home-cards {
     display: flex;
     justify-content: center;
     text-align: center;
-    flex-wrap: wrap;
 }
 .image-card {
     width: 480px;
@@ -585,30 +623,4 @@ article .mossy-frog-description {
     border-bottom-left-radius: 40px;
     border-bottom-right-radius: 40px;
     margin-top: -23px;
-}
-#others-cards {
-    display: flex;
-    flex-wrap: wrap;
-}
-.header-separator {
-    background-color: #A1C04C;
-    height: 24px;
-    border: none;
-    border-radius: 8px;
-    width: 100%;
-}
-.header-separator-bottom {
-    background-color: #F68B1F;
-    height: 8px;
-    border: none;
-    border-radius: 9px;
-    width: 1176px;
-}
-.view-all {
-    background-color: #A1C04C;
-    width: 200px;
-    color: black;
-    font-size: 32px;
-    padding: 16px;
-    border-radius: 40px;
 }
