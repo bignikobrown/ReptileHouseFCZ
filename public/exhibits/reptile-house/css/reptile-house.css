@@ -16,10 +16,15 @@ p {
 
 h2 {
     font-size: 64px;
+    
 }
 
 h1 {
     font-size: 88px;
+}
+
+h3{
+    font-size: 48px;
 }
 
 
@@ -154,6 +159,16 @@ footer a {
     list-style-type: none;
 }
 
+.main-container {
+    display: flex;
+    flex-direction: row;
+
+    & div.orange-side {
+        width: 100px;
+        align-self: stretch;
+        background-color: #F68B1F;
+    }
+}
 
 /* Vietnamese Mossy Frog */
 .animal-hero {
@@ -192,6 +207,15 @@ footer a {
         background-position: center;
         background-repeat: no-repeat;
     }
+
+            &.spider {
+        background-image: url("../assets/images/spider-tortoise-hero.jpg");
+        background-position-y: 0vh;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
     & .text-container {
         position: absolute;
         top: 0;
@@ -213,16 +237,7 @@ footer a {
 
 }
 
-.main-container {
-    display: flex;
-    flex-direction: row;
 
-    & div.orange-side {
-        width: 100px;
-        align-self: stretch;
-        background-color: #F68B1F;
-    }
-}
 
 /* Vietnam Mossy Frog */
 article .mossy-frog-description {
@@ -368,7 +383,54 @@ article .sunda-reproduction {
 }
 
 
-article .mossy-frog-conservation, .poison-conservation, .sunda-conservation {
+/* Spider Tortoise description */
+article .spider-description {
+    display: flex;
+    width: 100%;
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+
+    & hr {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    &.img {
+        background-image: url("../assets/images/spider-tortoise-description.jpg");
+        background-position-y: 30%;
+    }
+
+    & .spider-overlay-box-description {
+        display: flex;
+        right: 0;
+        width: 40%;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+
+        & h2 {
+
+            margin-bottom: 1%;
+            color: white;
+        }
+
+        & p {
+            max-width: 70%;
+            margin-bottom: 1%;
+            color: white;
+        }
+    }
+}
+
+
+article .mossy-frog-conservation, .poison-conservation, .sunda-conservation, .spider-conservation {
     display: flex;
     flex-direction: column;
     background-color: #FBCC9D;
@@ -517,9 +579,54 @@ article .sunda-behavior {
     }
 }
 
-section.mossy-frog-habitat-placement, .poison-habitat-placement, .sunda-habitat-placement {
+/* spider tortoise behavior */
+article .spider-behavior {
+    display: flex;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+    color: white;
+    justify-content: start;
+
+    &.img {
+        background-image: url("../assets/images/spider-tortoise-behavior.webp");
+        background-position-y: 60%;
+        transform: scaleX(-1);
+    }
+
+    & .spider-overlay-box-behavior {
+        transform: scaleX(-1);
+        display: flex;
+        position: relative;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        width: 40%;
+        left: 0;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    & hr.orange {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    & h2,
+    p {
+        width: 70%;
+        margin-bottom: 1%;
+    }
+}
+
+section.mossy-frog-habitat-placement, .poison-habitat-placement, .sunda-habitat-placement, .spider-habitat-placement {
     position: relative;
 }
+
 /* Vietnamese Mossy Frog */
 section.mossy-frog-habitat-container{
     position: absolute;
@@ -543,6 +650,7 @@ section.mossy-frog-habitat-container{
             align-items: center;
             display: flex;
             flex-direction: column;
+            margin-bottom: 5%;
         }
     }
 
@@ -571,6 +679,7 @@ section.poison-habitat-container{
             align-items: center;
             display: flex;
             flex-direction: column;
+            margin-bottom: 5%;
         }
     }
 }
@@ -602,11 +711,43 @@ section.sunda-habitat-container{
             display: flex;
             flex-direction: column;
             margin: auto 5% auto 5%;
+            margin-bottom: 5%;
         }
     }
 }
 
-section.mossy-frog-bottom, .poison-bottom, .sunda-bottom{
+section.spider-habitat-container{
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    top: 78vh;
+
+
+    & section.spider-habitat{
+        display: flex;
+        flex: row;
+        width: 70%;
+        height: 35vh;
+        background-color: #FBCC9D;
+        box-shadow: black;
+        & img{
+            max-width: 30%;
+        }
+        & section.information-container {
+            justify-self: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            margin: auto 5% auto 5%;
+            margin-bottom: 5%;
+        }
+    }
+}
+
+section.mossy-frog-bottom, .poison-bottom, .sunda-bottom, .spider-bottom{
     display: flex;
     margin-top: 26vh;
     margin-bottom: 10vh;
@@ -694,10 +835,6 @@ footer a {
 .fcz-breadcrumb-list {
     display: flex;
     gap: 100px;
-}
-h2 {
-    font-size: 64px;
-    font-weight: lighter;
 }
 .header-separator-index {
     left: 10%;
@@ -805,11 +942,24 @@ article .mossy-frog-description {
 .poison-dart-frog-hero {
     border-radius: 40;
 }
+
+.home-cards-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
 .home-cards {
+    max-width: 90%;
     display: flex;
     justify-content: center;
     text-align: center;
 }
+
+.card{
+    margin: 1%;
+}
+
 .image-card {
     width: 480px;
     height: 720px;
@@ -826,7 +976,7 @@ article .mossy-frog-description {
     font-weight: lighter;
     border-bottom-left-radius: 40px;
     border-bottom-right-radius: 40px;
-    margin-top: -23px;
+    margin-top: -60px;
 }
 #others-cards {
     display: flex;
