@@ -220,6 +220,13 @@ footer a {
         background-position: center;
         background-repeat: no-repeat;
     }
+                &.painted {
+        background-image: url("../assets/images/painted-terrapin-turtle-hero.jpg");
+        background-position-y: 30%;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
 
     & .text-container {
         position: absolute;
@@ -434,6 +441,7 @@ article .spider-description {
     }
 }
 
+/* Prehensile Tailed Skink Description*/
 article .skink-description {
     display: flex;
     width: 100%;
@@ -479,8 +487,53 @@ article .skink-description {
     }
 }
 
+article .painted-description {
+    display: flex;
+    width: 100%;
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
 
-article .mossy-frog-conservation, .poison-conservation, .sunda-conservation, .spider-conservation, .skink-conservation {
+    & hr {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    &.img {
+        background-image: url("../assets/images/painted-terrapin-description.jpg");
+        background-position-y: 30%;
+    }
+
+    & .painted-overlay-box-description {
+        display: flex;
+        right: 0;
+        width: 40%;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+
+        & h2 {
+
+            margin-bottom: 1%;
+            color: white;
+        }
+
+        & p {
+            max-width: 70%;
+            margin-bottom: 1%;
+            color: white;
+        }
+    }
+}
+
+
+article .mossy-frog-conservation, .poison-conservation, .sunda-conservation, .spider-conservation, .skink-conservation, .painted-conservation {
     display: flex;
     flex-direction: column;
     background-color: #FBCC9D;
@@ -717,7 +770,51 @@ article .skink-behavior {
     }
 }
 
-section.mossy-frog-habitat-placement, .poison-habitat-placement, .sunda-habitat-placement, .spider-habitat-placement, .skink-habitat-placement {
+/* painted terrapin behavior */
+article .painted-behavior {
+    display: flex;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+    color: white;
+    justify-content: start;
+
+    &.img {
+        background-image: url("../assets/images/painted-terrapin-behavior.jpeg");
+        background-position-y: 60%;
+        transform: scaleX(-1);
+    }
+
+    & .painted-overlay-box-behavior {
+        transform: scaleX(-1);
+        display: flex;
+        position: relative;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        width: 40%;
+        left: 0;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    & hr.orange {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    & h2,
+    p {
+        width: 70%;
+        margin-bottom: 1%;
+    }
+}
+
+section.mossy-frog-habitat-placement, .poison-habitat-placement, .sunda-habitat-placement, .spider-habitat-placement, .skink-habitat-placement, .painted-habitat-placement {
     position: relative;
 }
 
@@ -852,7 +949,6 @@ section.spider-habitat-container{
     border-radius: 8px;
     top: 78vh;
 
-
     & .skink-habitat{
         display: flex;
         flex: row;
@@ -874,7 +970,38 @@ section.spider-habitat-container{
     }
 }
 
-.mossy-frog-bottom, .poison-bottom, .sunda-bottom, .spider-bottom, .skink-bottom{
+/* Painted Habitat */
+.painted-habitat-container{
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    top: 78vh;
+
+    & .painted-habitat{
+        display: flex;
+        flex: row;
+        width: 70%;
+        height: 35vh;
+        background-color: #FBCC9D;
+        box-shadow: black;
+        & img{
+            max-width: 30%;
+        }
+        & .information-container {
+            justify-self: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            margin: auto 5% auto 5%;
+            margin-bottom: 5%;
+        }
+    }
+}
+
+.mossy-frog-bottom, .poison-bottom, .sunda-bottom, .spider-bottom, .skink-bottom, .painted-bottom{
     display: flex;
     margin-top: 26vh;
     margin-bottom: 10vh;
