@@ -167,7 +167,6 @@ footer a {
     }
 }
 
-/* Vietnamese Mossy Frog */
 .animal-hero {
     position: relative;
     width: 100%;
@@ -229,6 +228,14 @@ footer a {
     }
 
                     &.indigo {
+        background-image: url("../assets/images/painted-terrapin-turtle-hero.jpg");
+        background-position-y: 30%;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+     
+                        &.galapagos {
         background-image: url("../assets/images/painted-terrapin-turtle-hero.jpg");
         background-position-y: 30%;
         background-size: cover;
@@ -586,9 +593,55 @@ article .indigo-description {
     }
 }
 
+/* galapagos description */
+article .galapagos-description {
+    display: flex;
+    width: 100%;
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+
+    & hr {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    &.img {
+        background-image: url("../assets/images/galapagos-tortoise-description.jpg");
+        background-position-y: 30%;
+    }
+
+    & .galapagos-overlay-box-description {
+        display: flex;
+        right: 0;
+        width: 40%;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+
+        & h2 {
+
+            margin-bottom: 1%;
+            color: white;
+        }
+
+        & p {
+            max-width: 70%;
+            margin-bottom: 1%;
+            color: white;
+        }
+    }
+}
+
 
 article .mossy-frog-conservation, .poison-conservation, .sunda-conservation,
- .spider-conservation, .skink-conservation, .painted-conservation, .indigo-conservation {
+ .spider-conservation, .skink-conservation, .painted-conservation, .indigo-conservation, .galapagos-conservation {
     display: flex;
     flex-direction: column;
     background-color: #FBCC9D;
@@ -912,9 +965,51 @@ article .indigo-reproduction {
     }
 }
 
+/* galapagos behavior */
+article .galapagos-behavior {
+    display: flex;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+    color: white;
+    justify-content: start;
+
+    &.img {
+        background-image: url("../assets/images/galapagos-tortoise-behavior.jpg");
+        background-position-y: 60%;
+    }
+
+    & .galapagos-overlay-box-behavior {
+        display: flex;
+        position: relative;
+        background-color: rgba(0, 0, 0, .5);
+        height: 100%;
+        width: 40%;
+        left: 0;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    & hr.orange {
+        background-color: #F68B1F;
+        border: none;
+        border-radius: 9px;
+        height: 6px;
+        width: 90%;
+    }
+
+    & h2,
+    p {
+        width: 70%;
+        margin-bottom: 1%;
+    }
+}
+
 
 section.mossy-frog-habitat-placement, .poison-habitat-placement, .sunda-habitat-placement, .spider-habitat-placement,
- .skink-habitat-placement, .painted-habitat-placement, .indigo-habitat-placement {
+ .skink-habitat-placement, .painted-habitat-placement, .indigo-habitat-placement, .galapagos-habitat-placement {
     position: relative;
 }
 
@@ -1132,7 +1227,39 @@ section.spider-habitat-container{
     }
 }
 
-.mossy-frog-bottom, .poison-bottom, .sunda-bottom, .spider-bottom, .skink-bottom, .painted-bottom, .indigo-bottom{
+/* galapagos habitat */
+.galapagos-habitat-container{
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    top: 60vh;
+
+    & .galapagos-habitat{
+        display: flex;
+        flex: row;
+        width: 70%;
+        height: 48vh;
+        background-color: #FBCC9D;
+        box-shadow: black;
+        & img{
+            max-width: 30%;
+        }
+        & .information-container {
+            justify-self: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            margin: auto 5% auto 5%;
+            margin-bottom: 5%;
+        }
+    }
+}
+
+.mossy-frog-bottom, .poison-bottom, .sunda-bottom, .spider-bottom, .skink-bottom,
+ .painted-bottom, .indigo-bottom, .galapagos-bottom{
     display: flex;
     margin-top: 26vh;
     margin-bottom: 10vh;
