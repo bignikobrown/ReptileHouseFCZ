@@ -611,3 +611,32 @@ article .mossy-frog-description {
         width:560px;
     }
 }
+
+@media (max-width: 768px) {
+    .image-card {
+        width: 240px;
+        height: 320px;
+    }
+    .card-name {
+        font-size: 16px;
+    }
+    .header-separator-index {
+        width: 100%;
+    }
+    #fcz-logo {
+        margin-left: 25px;
+    }
+    .footer-line {
+        height: 560px;
+    }
+    .fcz-breadcrumb-list {
+        gap: 0px;
+    }
+    #fcz-breadcrumb-list-footer li {
+        flex-wrap: wrap;
+        justify-content: center;
+        & li {
+        font-size: 16px;            
+        }
+    }
+}
