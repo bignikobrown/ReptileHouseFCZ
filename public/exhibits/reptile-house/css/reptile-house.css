@@ -16,14 +16,14 @@ p {
 
 h2 {
     font-size: 64px;
-    
+
 }
 
 h1 {
     font-size: 88px;
 }
 
-h3{
+h3 {
     font-size: 48px;
 }
 
@@ -102,6 +102,7 @@ footer a {
 .hero-img {
     filter: blur(2px);
 }
+
 .hero-img {
     width: 100%;
     height: 817px;
@@ -186,8 +187,9 @@ footer a {
             background-image: url("../assets/images/vietnamese-mossy-frog-hero.jpg");
             background-position-y: -60vh;
         }
-        
+
     }
+
     &.poison {
         background-image: url("../assets/images/poison-dart-frog-hero.jpg");
         background-position-y: 0vh;
@@ -196,7 +198,7 @@ footer a {
         background-repeat: no-repeat;
     }
 
-        &.sunda {
+    &.sunda {
         background-image: url("../assets/images/sunda-gharial-hero.jpg");
         background-position-y: 0vh;
         background-size: cover;
@@ -204,22 +206,23 @@ footer a {
         background-repeat: no-repeat;
     }
 
-            &.spider {
+    &.spider {
         background-image: url("../assets/images/spider-tortoise-hero.jpg");
         background-position-y: 0vh;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
     }
-    
-            &.skink {
+
+    &.skink {
         background-image: url("../assets/images/prehensile-tailed-skink-hero.jpg");
         background-position-y: 30%;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
     }
-                &.painted {
+
+    &.painted {
         background-image: url("../assets/images/painted-terrapin-turtle-hero.jpg");
         background-position-y: 30%;
         background-size: cover;
@@ -227,29 +230,31 @@ footer a {
         background-repeat: no-repeat;
     }
 
-                    &.indigo {
+    &.indigo {
         background-image: url("../assets/images/painted-terrapin-turtle-hero.jpg");
         background-position-y: 30%;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
     }
-     
-                        &.galapagos {
+
+    &.galapagos {
         background-image: url("../assets/images/painted-terrapin-turtle-hero.jpg");
         background-position-y: 30%;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
     }
-                            &.monitor {
+
+    &.monitor {
         background-image: url("../assets/images/black-tree-monitor-hero.jpg");
         background-position-y: 30%;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
     }
-                                &.leaf {
+
+    &.leaf {
         background-image: url("../assets/images/black-breasted-leaf-turtle-hero.jpg");
         background-position-y: 30%;
         background-size: cover;
@@ -367,7 +372,7 @@ article .poison-description {
         & h2 {
 
             margin-bottom: 1%;
-           color: white;
+            color: white;
         }
 
         & p {
@@ -747,9 +752,16 @@ article .leaf-reproduction {
 }
 
 
-article .mossy-frog-conservation, .poison-conservation, .sunda-conservation,
- .spider-conservation, .skink-conservation, .painted-conservation, .indigo-conservation,
-  .galapagos-conservation, .monitor-conservation, .leaf-conservation {
+article .mossy-frog-conservation,
+.poison-conservation,
+.sunda-conservation,
+.spider-conservation,
+.skink-conservation,
+.painted-conservation,
+.indigo-conservation,
+.galapagos-conservation,
+.monitor-conservation,
+.leaf-conservation {
     display: flex;
     flex-direction: column;
     background-color: #FBCC9D;
@@ -1199,14 +1211,21 @@ article .leaf-behavior {
 }
 
 
-section.mossy-frog-habitat-placement, .poison-habitat-placement, .sunda-habitat-placement, .spider-habitat-placement,
- .skink-habitat-placement, .painted-habitat-placement, .indigo-habitat-placement,
-  .galapagos-habitat-placement, .monitor-habitat-placement, .leaf-habitat-placement{
+section.mossy-frog-habitat-placement,
+.poison-habitat-placement,
+.sunda-habitat-placement,
+.spider-habitat-placement,
+.skink-habitat-placement,
+.painted-habitat-placement,
+.indigo-habitat-placement,
+.galapagos-habitat-placement,
+.monitor-habitat-placement,
+.leaf-habitat-placement {
     position: relative;
 }
 
 /* Vietnamese Mossy Frog */
-section.mossy-frog-habitat-container{
+section.mossy-frog-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1216,14 +1235,14 @@ section.mossy-frog-habitat-container{
     top: 45vh;
 
 
-    & section.mossy-frog-habitat{
+    & section.mossy-frog-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 40vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        
+
         & section.information-container {
             align-items: center;
             display: flex;
@@ -1235,7 +1254,7 @@ section.mossy-frog-habitat-container{
 }
 
 /* Poison Dart Frog */
-section.poison-habitat-container{
+section.poison-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1245,14 +1264,14 @@ section.poison-habitat-container{
     top: 110vh;
 
 
-    & section.poison-habitat{
+    & section.poison-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 35vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        
+
         & section.information-container {
             align-items: center;
             display: flex;
@@ -1263,7 +1282,7 @@ section.poison-habitat-container{
 }
 
 /* Sunda Habitat */
-section.sunda-habitat-container{
+section.sunda-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1273,16 +1292,18 @@ section.sunda-habitat-container{
     top: 70vh;
 
 
-    & section.sunda-habitat{
+    & section.sunda-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 35vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & section.information-container {
             justify-self: center;
             align-items: center;
@@ -1295,7 +1316,7 @@ section.sunda-habitat-container{
 }
 
 /* Spider Habitat */
-section.spider-habitat-container{
+section.spider-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1305,16 +1326,18 @@ section.spider-habitat-container{
     top: 78vh;
 
 
-    & section.spider-habitat{
+    & section.spider-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 35vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & section.information-container {
             justify-self: center;
             align-items: center;
@@ -1327,7 +1350,7 @@ section.spider-habitat-container{
 }
 
 /* Skink Habitat */
-.skink-habitat-container{
+.skink-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1336,16 +1359,18 @@ section.spider-habitat-container{
     border-radius: 8px;
     top: 78vh;
 
-    & .skink-habitat{
+    & .skink-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 35vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & .information-container {
             justify-self: center;
             align-items: center;
@@ -1358,7 +1383,7 @@ section.spider-habitat-container{
 }
 
 /* Painted Habitat */
-.painted-habitat-container{
+.painted-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1367,16 +1392,18 @@ section.spider-habitat-container{
     border-radius: 8px;
     top: 78vh;
 
-    & .painted-habitat{
+    & .painted-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 35vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & .information-container {
             justify-self: center;
             align-items: center;
@@ -1389,7 +1416,7 @@ section.spider-habitat-container{
 }
 
 /* indigo habitat */
-.indigo-habitat-container{
+.indigo-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1398,16 +1425,18 @@ section.spider-habitat-container{
     border-radius: 8px;
     top: 60vh;
 
-    & .indigo-habitat{
+    & .indigo-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 48vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & .information-container {
             justify-self: center;
             align-items: center;
@@ -1420,7 +1449,7 @@ section.spider-habitat-container{
 }
 
 /* galapagos habitat */
-.galapagos-habitat-container{
+.galapagos-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1429,16 +1458,18 @@ section.spider-habitat-container{
     border-radius: 8px;
     top: 60vh;
 
-    & .galapagos-habitat{
+    & .galapagos-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 48vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & .information-container {
             justify-self: center;
             align-items: center;
@@ -1451,7 +1482,7 @@ section.spider-habitat-container{
 }
 
 /* monitor habitat */
-.monitor-habitat-container{
+.monitor-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1460,16 +1491,18 @@ section.spider-habitat-container{
     border-radius: 8px;
     top: 60vh;
 
-    & .monitor-habitat{
+    & .monitor-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 48vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & .information-container {
             justify-self: center;
             align-items: center;
@@ -1482,7 +1515,7 @@ section.spider-habitat-container{
 }
 
 /* leaf turtle habitat */
-.leaf-habitat-container{
+.leaf-habitat-container {
     position: absolute;
     display: flex;
     width: 100%;
@@ -1491,16 +1524,18 @@ section.spider-habitat-container{
     border-radius: 8px;
     top: 80vh;
 
-    & .leaf-habitat{
+    & .leaf-habitat {
         display: flex;
         flex: row;
         width: 70%;
         height: 48vh;
         background-color: #FBCC9D;
         box-shadow: black;
-        & img{
+
+        & img {
             max-width: 30%;
         }
+
         & .information-container {
             justify-self: center;
             align-items: center;
@@ -1512,8 +1547,16 @@ section.spider-habitat-container{
     }
 }
 
-.mossy-frog-bottom, .poison-bottom, .sunda-bottom, .spider-bottom, .skink-bottom,
- .painted-bottom, .indigo-bottom, .galapagos-bottom, .monitor-bottom, .leaf-bottom{
+.mossy-frog-bottom,
+.poison-bottom,
+.sunda-bottom,
+.spider-bottom,
+.skink-bottom,
+.painted-bottom,
+.indigo-bottom,
+.galapagos-bottom,
+.monitor-bottom,
+.leaf-bottom {
     display: flex;
     margin-top: 26vh;
     margin-bottom: 10vh;
@@ -1538,6 +1581,7 @@ footer {
 #fcz-logo {
     margin-left: 100px;
 }
+
 a,
 footer {
     color: rgb(0, 0, 0);
@@ -1551,21 +1595,25 @@ footer a {
 .footer-title {
     font-weight: bold;
 }
+
 .footer-line {
     height: 200px;
     margin-left: 100px;
 }
+
 .hero-img {
     width: 100%;
     height: 817px;
     object-fit: cover;
     object-position: center;
 }
+
 .hero {
     position: relative;
     text-align: center;
     color: white;
 }
+
 .page-title {
     font-size: 96px;
     position: absolute;
@@ -1573,6 +1621,7 @@ footer a {
     left: 50%;
     transform: translate(-50%, -50%);
 }
+
 .breadcrumb-section {
     position: absolute;
     bottom: 8px;
@@ -1587,10 +1636,12 @@ footer a {
         border-radius: 40px;
     }
 }
+
 .fcz-breadcrumb-nav a {
     display: flex;
     text-decoration: none;
 }
+
 .breadcrumb-item {
     display: flex;
     background-color: #E7E7C6;
@@ -1602,6 +1653,7 @@ footer a {
     display: flex;
     gap: 100px;
 }
+
 .header-separator-index {
     left: 10%;
     margin-top: -50px;
@@ -1612,6 +1664,7 @@ footer a {
     width: 1000px;
     margin-left: 0px;
 }
+
 .animal-hero {
     display: flex;
     width: 100%;
@@ -1642,6 +1695,7 @@ footer a {
         filter: blur(0px);
     }
 }
+
 article .mossy-frog-description {
     display: flex;
     width: 100%;
@@ -1666,6 +1720,7 @@ article .mossy-frog-description {
         color: white;
     }
 }
+
 .bottom-hero {
     position: relative;
     margin-top: 80px;
@@ -1705,11 +1760,12 @@ article .mossy-frog-description {
         margin-right: 0;
     }
 }
+
 .poison-dart-frog-hero {
     border-radius: 40;
 }
 
-.home-cards-container{
+.home-cards-container {
     width: 100%;
     display: flex;
     justify-content: center;
@@ -1722,7 +1778,7 @@ article .mossy-frog-description {
     text-align: center;
 }
 
-.card{
+.card {
     margin: 1%;
 }
 
@@ -1734,6 +1790,7 @@ article .mossy-frog-description {
     border-top-left-radius: 40px;
     border-top-right-radius: 40px;
 }
+
 .card-name {
     color: white;
     line-height: 82px;
@@ -1744,10 +1801,12 @@ article .mossy-frog-description {
     border-bottom-right-radius: 40px;
     margin-top: -60px;
 }
+
 #others-cards {
     display: flex;
     flex-wrap: wrap;
 }
+
 .header-separator {
     background-color: #A1C04C;
     height: 24px;
@@ -1755,6 +1814,7 @@ article .mossy-frog-description {
     border-radius: 8px;
     width: 100%;
 }
+
 .header-separator-bottom {
     background-color: #F68B1F;
     height: 8px;
@@ -1762,6 +1822,7 @@ article .mossy-frog-description {
     border-radius: 9px;
     width: 1176px;
 }
+
 .view-all {
     background-color: #A1C04C;
     width: 200px;
@@ -1770,10 +1831,34 @@ article .mossy-frog-description {
     padding: 16px;
     border-radius: 40px;
 }
+
 .card-all-reptiles {
     width: 560px;
 
     & img {
-        width:560px;
+        width: 560px;
     }
+}
+
+@media screen and (max-width: 393px) {
+    .hero-img {
+        width: 200px;
+    }
+
+    div.fcz-header-container {
+        width: 200px;
+    }
+
+     ul.fcz-nav-list {
+        width: 200px;
+        font-size: 24px;
+     }
+
+     footer {
+        width: 200px;
+     }
+
+     .image-card {
+        width: 140px;
+     }
 }
