@@ -1793,20 +1793,7 @@ article .mossy-frog-description {
         width:560px;
     }
 }
-
 @media (max-width: 768px) {
-    p{
-        font-size: 24px;
-    }
-    h1{
-        font-size: 48px;
-    }
-    h2{
-        font-size: 36px;
-    }
-    h3{
-        font-size: 32px;
-    }
     .image-card {
         width: 240px;
         height: 320px;
@@ -1834,17 +1821,49 @@ article .mossy-frog-description {
         font-size: 16px;            
         }
     }
-    .bottom-hero-line{
+    .breadcrumb-item {
+        padding: 10px;
+        margin-left: 8px;
+    }
+    .fcz-breadcrumb-nav {
+        margin-left: -48px;
+    }
+    .bottom-hero-line {
+        width: 100% !important;
+    }
+    .fcz-nav-list {
+        padding: 0;
+    }
+    .fcz-nav-link {
+        font-size: 24px;
+    }
+    .hero-img {
+        object-position: left;
+    }
+    .home-cards {
         max-width: 100%;
     }
-    .bottom-hero-text{
-        font-size: 32px;
-        text-align: end;
+    .header-separator-bottom {
+        max-width: 100%;
     }
-    nav.fcz-main-nav a{
+    .bottom-hero-te{
+        font-size: 48px !important;
+    }
+    p{
+        font-size: 24px;
+    }
+    h1{
+        font-size: 48px;
+    }
+    h2{
         font-size: 36px;
     }
-
+    h3{
+        font-size: 32px;
+    }
+    .learn-about{
+        font-size: 64px;
+    }
     .animal-hero.mossy-frog{
         background-position-y: 30%;
     }
@@ -1892,30 +1911,10 @@ article .mossy-frog-description {
         /* & p{
             margin: 0px 5% 3% 5%;
         } */
-    .breadcrumb-item {
-        padding: 10px;
-        margin-left: 8px;
     }
-    .fcz-breadcrumb-nav {
-        margin-left: -48px;
-    }
-    .bottom-hero-line {
-        width: 10px;
-    }
-    .fcz-nav-list {
-        padding: 0;
-    }
-    .fcz-nav-link {
-        font-size: 24px;
-    }
-    .hero-img {
-        object-position: left;
-    }
-    .home-cards {
-        max-width: 100%;
-    }
-    .header-separator-bottom {
-        max-width: 100%;
-    }
+
+
 }
-}
+
+
+
