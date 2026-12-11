@@ -1813,7 +1813,7 @@ article .mossy-frog-description {
         margin-left: 25px;
     }
     .footer-line {
-        height: 560px;
+        height: 960px;
         margin-left: 32px;
     }
     .fcz-breadcrumb-list {
@@ -1919,9 +1919,8 @@ article .mossy-frog-description {
     }
 
 
-}
 
-@media (max-width: 768px) {
+
     .breadcrumb-title {
         font-size: 24px !important;
         width: 100% !important;
@@ -1938,16 +1937,12 @@ article .mossy-frog-description {
 
     .home-cards-container {
         display: flex;
-        flex-wrap: wrap;
+        flex-direction: row;
     }
 
     #footer-dossier-pages {
         display: flex;
         flex-direction: column;
-    }
-
-    .footer-line {
-        height: 960px;
     }
 
     .bottom-hero-text {
@@ -1987,4 +1982,5 @@ article .mossy-frog-description {
 .page-description {
     font-size: 24px;
 }
+
 }
