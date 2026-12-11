@@ -1853,12 +1853,13 @@ article .mossy-frog-description {
      .painted-overlay-box-description, .galapagos-overlay-box-description, .monitor-overlay-box-description{
         width: 60% !important;
     }
-    .poison-overlay-box-description, .spider-overlay-box-description{
+    .poison-overlay-box-description, .spider-overlay-box-description, .sunda-overlay-box-description{
         width: 86% !important;
     }
     /* conservation information */
     .mossy-frog-conservation p, .poison-conservation p, .leaf-conservation p,
-     .painted-conservation p, .galapagos-conservation p, .spider-conservation p, .monitor-conservation p, skink-conservation p{
+     .painted-conservation p, .galapagos-conservation p, .spider-conservation p,
+      .monitor-conservation p, skink-conservation p, sunda-conservation p{
         width: 60% !important;
     }
     /* bottom information */
@@ -1877,7 +1878,7 @@ article .mossy-frog-description {
     .spider-overlay-box-behavior{
         width: 80% !important;
     }
-    .painted-overlay-box-behavior, .galapagos-overlay-box-behavior, .skink-overlay-box-behavior{
+    .painted-overlay-box-behavior, .galapagos-overlay-box-behavior, .skink-overlay-box-behavior, .sunda-overlay-box-behavior{
         width: 60% !important;
     }
     /* get help here */
