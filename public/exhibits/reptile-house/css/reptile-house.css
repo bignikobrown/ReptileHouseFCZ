@@ -1850,7 +1850,8 @@ article .mossy-frog-description {
     }
     /* top information */
     .mossy-overlay-box-description, .leaf-overlay-box-reproduction,
-     .painted-overlay-box-description, .galapagos-overlay-box-description, .monitor-overlay-box-description{
+     .painted-overlay-box-description, .galapagos-overlay-box-description,
+      .monitor-overlay-box-description, .indigo-overlay-box-description{
         width: 60% !important;
     }
     .poison-overlay-box-description, .spider-overlay-box-description, .sunda-overlay-box-description{
@@ -1859,7 +1860,7 @@ article .mossy-frog-description {
     /* conservation information */
     .mossy-frog-conservation p, .poison-conservation p, .leaf-conservation p,
      .painted-conservation p, .galapagos-conservation p, .spider-conservation p,
-      .monitor-conservation p, skink-conservation p, sunda-conservation p{
+      .monitor-conservation p, skink-conservation p, .sunda-conservation p, .indigo-conservation p{
         width: 60% !important;
     }
     /* bottom information */
@@ -1875,7 +1876,7 @@ article .mossy-frog-description {
         width: 85% !important;
     }
     }
-    .spider-overlay-box-behavior{
+    .spider-overlay-box-behavior, .indigo-overlay-box-reproduction{
         width: 80% !important;
     }
     .painted-overlay-box-behavior, .galapagos-overlay-box-behavior, .skink-overlay-box-behavior, .sunda-overlay-box-behavior{
