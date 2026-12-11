@@ -1779,6 +1779,18 @@ article .mossy-frog-description {
 }
 
 @media (max-width: 768px) {
+    p{
+        font-size: 24px;
+    }
+    h1{
+        font-size: 48px;
+    }
+    h2{
+        font-size: 36px;
+    }
+    h3{
+        font-size: 32px;
+    }
     .image-card {
         width: 240px;
         height: 320px;
@@ -1806,6 +1818,35 @@ article .mossy-frog-description {
         }
     }
     .bottom-hero-line{
-        max-width: 60%;
+        max-width: 100%;
+    }
+    .bottom-hero-text{
+        font-size: 32px;
+        text-align: end;
+    }
+    nav.fcz-main-nav a{
+        font-size: 36px;
+    }
+
+    .animal-hero.mossy-frog{
+        background-position-y: 30%;
+    }
+    .mossy-overlay-box-description{
+        width: 60% !important;
+    }
+    .mossy-frog-conservation p{
+        width: 60% !important;
+    }
+    .mossy-overlay-box-behavior{
+        width: 50% !important;
+    }
+    .mossy-frog-habitat{
+        width: 96% !important;
+        & h3{
+            margin-bottom: 5%;
+        }
+        & p{
+            margin: 0px 5% 3% 5%;
+        }
     }
 }
