@@ -1841,24 +1841,22 @@ article .mossy-frog-description {
 }
 
 @media screen and (max-width: 393px) {
-    .hero-img {
-        width: 200px;
+
+    .breadcrumb-item {
+        display: flex;
+        background-color: #E7E7C6;
+        font-size: 32px;
+        border-radius: 40px;
+        padding: 8px;
+        justify-content: space-around;
     }
 
-    div.fcz-header-container {
-        width: 200px;
+    & .breadcrumb-title {
+        font-size: px;
+        width: 347px;
+        height: 84px;
+        background-color: #A1C04C;
+        color: black;
+        border-radius: 40px;
     }
-
-     ul.fcz-nav-list {
-        width: 200px;
-        font-size: 24px;
-     }
-
-     footer {
-        width: 200px;
-     }
-
-     .image-card {
-        width: 140px;
-     }
 }
