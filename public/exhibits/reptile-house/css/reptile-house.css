@@ -150,6 +150,11 @@ footer a {
     border-radius: 40px;
 }
 
+.page-description {
+    font-size: 64px;
+    font-weight: lighter;
+}
+
 .fcz-breadcrumb-list {
     display: flex;
     gap: 100px;
@@ -1670,17 +1675,17 @@ article .mossy-frog-description {
     position: relative;
     margin-top: 80px;
 
-    .texts,
+    #texts,
     p {
         position: absolute;
-        text-align: bottom left;
-        font-size: 64px;
         color: white;
         font-family: "libre-franklin";
-        font-weight: 200px;
-        bottom: 8px;
         right: 16px;
+        font-size: 64px;
         transform: translateX(-20px);
+        margin-top: -128px;
+        width:max-content;
+        margin-bottom: 80px;
     }
 
     img {
@@ -1701,7 +1706,6 @@ article .mossy-frog-description {
         border-radius: 9px;
         border: none;
         width: 1176px;
-        margin-left: auto;
         margin-right: 0;
     }
 }
@@ -1716,6 +1720,15 @@ article .mossy-frog-description {
 }
 
 .home-cards {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 90%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.home-cards-index {
     max-width: 90%;
     display: flex;
     justify-content: center;
@@ -1739,6 +1752,7 @@ article .mossy-frog-description {
     line-height: 82px;
     background-color: #F68B1F;
     font-size: 36px;
+    flex-wrap: wrap;
     font-weight: lighter;
     border-bottom-left-radius: 40px;
     border-bottom-right-radius: 40px;
@@ -1749,6 +1763,8 @@ article .mossy-frog-description {
     flex-wrap: wrap;
 }
 .header-separator {
+    display: flex;
+    justify-content: center;
     background-color: #A1C04C;
     height: 24px;
     border: none;
@@ -1794,6 +1810,7 @@ article .mossy-frog-description {
     }
     .footer-line {
         height: 560px;
+        margin-left: 32px;
     }
     .fcz-breadcrumb-list {
         gap: 0px;
@@ -1804,5 +1821,30 @@ article .mossy-frog-description {
         & li {
         font-size: 16px;            
         }
+    }
+    .breadcrumb-item {
+        padding: 10px;
+        margin-left: 8px;
+    }
+    .fcz-breadcrumb-nav {
+        margin-left: -48px;
+    }
+    .bottom-hero-line {
+        width: 10px;
+    }
+    .fcz-nav-list {
+        padding: 0;
+    }
+    .fcz-nav-link {
+        font-size: 24px;
+    }
+    .hero-img {
+        object-position: left;
+    }
+    .home-cards {
+        max-width: 100%;
+    }
+    .header-separator-bottom {
+        max-width: 100%;
     }
 }
