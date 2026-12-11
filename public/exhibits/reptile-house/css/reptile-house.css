@@ -161,6 +161,11 @@ footer a {
     list-style-type: none;
 }
 
+#footer-dossier-pages {
+    display: flex;
+    flex-direction: row;
+}
+
 .main-container {
     display: flex;
     flex-direction: row;
@@ -1916,5 +1921,70 @@ article .mossy-frog-description {
 
 }
 
+@media (max-width: 768px) {
+    .breadcrumb-title {
+        font-size: 24px !important;
+        width: 100% !important;
+    }
 
+    .hero-img {
+        height: 320px;
+    }
 
+    .page-title {
+        transform: translate(-50%, -100%);
+        font-size: 48px;
+    }
+
+    .home-cards-container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    #footer-dossier-pages {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-line {
+        height: 960px;
+    }
+
+    .bottom-hero-text {
+        font-size: 24px !important;
+    }
+    .home-cards-index {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .fcz-header-container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    div.fcz-header-container {
+        & ul {
+            & li {
+                font-size: 0px;
+            }
+}
+    }
+
+    .image-card {
+        width: 320px;
+        height: 320px;
+    }
+    .card-all-reptiles {
+        & img {
+            width: 320px;
+        }
+}
+
+.page-title {
+    transform: translate(-50%, -100%);
+    font-size: 40px;
+}
+.page-description {
+    font-size: 24px;
+}
+}
