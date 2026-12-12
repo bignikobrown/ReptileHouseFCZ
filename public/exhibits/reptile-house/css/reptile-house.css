@@ -1250,7 +1250,7 @@ section.mossy-frog-habitat-container {
 
 section.mossy-frog-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 40vh;
     background-color: #FBCC9D;
@@ -1279,7 +1279,7 @@ section.poison-habitat-container {
 
 section.poison-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 35vh;
     background-color: #FBCC9D;
@@ -1306,7 +1306,7 @@ section.sunda-habitat-container {
 
 section.sunda-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 35vh;
     background-color: #FBCC9D;
@@ -1337,7 +1337,7 @@ section.spider-habitat-container {
 
 section.spider-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 35vh;
     background-color: #FBCC9D;
@@ -1367,7 +1367,7 @@ section.spider-habitat {
 
 .skink-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 35vh;
     background-color: #FBCC9D;
@@ -1397,7 +1397,7 @@ section.spider-habitat {
 
 .painted-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 35vh;
     background-color: #FBCC9D;
@@ -1427,7 +1427,7 @@ section.spider-habitat {
 
 .indigo-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 48vh;
     background-color: #FBCC9D;
@@ -1457,7 +1457,7 @@ section.spider-habitat {
 
 .galapagos-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 48vh;
     background-color: #FBCC9D;
@@ -1487,7 +1487,7 @@ section.spider-habitat {
 
 .monitor-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 48vh;
     background-color: #FBCC9D;
@@ -1517,7 +1517,7 @@ section.spider-habitat {
 
 .leaf-habitat {
     display: flex;
-    
+
     width: 70%;
     height: 48vh;
     background-color: #FBCC9D;
@@ -2103,7 +2103,9 @@ article .mossy-frog-description {
     }
 
 
-    section.sunda-habitat-container, section.indigo-habitat-container, section.skink-habitat-container {
+    section.sunda-habitat-container,
+    section.indigo-habitat-container,
+    section.skink-habitat-container {
         position: absolute;
         display: flex;
         width: 100%;
@@ -2186,6 +2188,9 @@ article .mossy-frog-description {
 }
 
 @media screen and (max-width: 394px) {
+    h1 {
+        text-align: center;
+    }
 
     section.mossy-frog-habitat,
     section.poison-habitat,
@@ -2220,28 +2225,126 @@ article .mossy-frog-description {
             height: 235px;
         }
     }
+
     .mossy-overlay-box-description,
     .leaf-overlay-box-reproduction,
     .painted-overlay-box-description,
     .galapagos-overlay-box-description,
     .monitor-overlay-box-description,
-    .indigo-overlay-box-description, .poison-overlay-box-description,
+    .indigo-overlay-box-description,
+    .poison-overlay-box-description,
     .spider-overlay-box-description,
-    .sunda-overlay-box-description {
+    .sunda-overlay-box-description,
+    leaf-overlay-box-behavior {
         width: 100% !important;
     }
 
-    .mossy-overlay-box-behavior, .poison-overlay-box-behavior,
-    .monitor-overlay-box-reproduction, .leaf-behavior, .spider-overlay-box-behavior,
-    .indigo-overlay-box-reproduction, .painted-overlay-box-behavior,
+    .mossy-overlay-box-behavior,
+    .poison-overlay-box-behavior,
+    .monitor-overlay-box-reproduction,
+    .leaf-behavior,
+    .spider-overlay-box-behavior,
+    .indigo-overlay-box-reproduction,
+    .painted-overlay-box-behavior,
     .galapagos-overlay-box-behavior,
     .skink-overlay-box-behavior,
     .sunda-overlay-box-behavior {
         width: 100% !important;
     }
 
-    .poison-habitat-container{
+    .leaf-behavior {
+        & .leaf-overlay-box-behavior {
+            width: 100% !important;
+        }
+    }
+
+    .poison-habitat-container {
         top: 95vh !important;
     }
 
+    article .mossy-frog-description {
+        height: 70vh;
+    }
+
+    .mossy-frog-bottom, .spider-bottom {
+        margin-top: 65vh;
+    }
+
+    article .poison-description,
+    .painted-overlay-box-description,
+    .spider-overlay-box-description {
+        height: 88vh;
+
+        & p {
+            max-width: 90% !important;
+        }
+    }
+
+    article .poison-behavior,
+    .leaf-overlay-box-reproduction,
+    article .leaf-behaviorm,
+    article .painted-behavior,
+    article .spider-behavior, article .monitor-reproduction, article .skink-behavior, article .indigo-reproduction, article .sunda-behavior
+ {
+
+        & h2,
+        p {
+            width: 90%;
+        }
+    }
+    .monitor-overlay-box-description p{
+        width: 90%;
+    }
+
+    article .poison-description {
+        height: 88vh !important;
+    }
+
+    .poison-conservation p {
+        width: 80% !important;
+    }
+
+    .poison-habitat-container {
+        top: 104vh !important;
+    }
+
+    .poison-bottom {
+        margin-top: 53vh;
+    }
+
+    section.leaf-habitat-container {
+        top: 99vh;
+    }
+
+    .leaf-bottom {
+        margin-top: 64vh;
+    }
+
+    article .spider-description {
+        height: 93vh;
+    }
+
+    section.spider-habitat-container {
+        top: 86vh;
+    }
+    .mossy-frog-bottom, .poison-bottom, .sunda-bottom, .spider-bottom, .skink-bottom, .painted-bottom, .indigo-bottom, .galapagos-bottom, .monitor-bottom, .leaf-bottom {
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr;
+    }
+    section.indigo-habitat-container, section.sunda-habitat-container{
+        top: 65vh;
+    }
+    .indigo-bottom, .sunda-bottom{
+        margin-top: 57vh;
+    }
+    article .sunda-reproduction {
+    & .sunda-overlay-box-description {
+        & p {
+            max-width: 90%;
+        }
+    }
+    article .sunda-reproduction{
+        height: 100vh;
+    }
+}
 }
